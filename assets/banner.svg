@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Luca Cozzi — sviluppo web e automazioni per PMI">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6c49f2" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#6c49f2" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#6c49f2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6c49f2" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#6c49f2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6c49f2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="300" fill="#07080f"/>
+  <rect width="1280" height="300" fill="url(#dots)"/>
+  <circle cx="1010" cy="30" r="380" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="2" fill="url(#rule)"/>
+
+  <!-- logo mark -->
+  <g transform="translate(80 100)">
+    <rect width="64" height="64" rx="15" fill="#6c49f2"/>
+    <g transform="translate(32 32) scale(1.1) translate(-32 -32)">
+      <g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M32 24v6"/>
+        <path d="M13.5 30h37"/>
+        <path d="M13.5 30v10M32 30v10M50.5 30v10"/>
+      </g>
+      <rect x="25.5" y="15" width="13" height="9" rx="4.5" fill="#fff"/>
+      <rect x="7" y="40" width="13" height="9" rx="4.5" fill="#fff"/>
+      <rect x="25.5" y="40" width="13" height="9" rx="4.5" fill="#fff"/>
+      <rect x="44" y="40" width="13" height="9" rx="4.5" fill="#fff"/>
+    </g>
+  </g>
+
+  <!-- name block -->
+  <text x="172" y="146" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff">Luca Cozzi</text>
+  <text x="173" y="178" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="500" fill="#b9b5d6">Sviluppo web e automazioni per PMI</text>
+  <text x="173" y="206" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.4" fill="#7d7899">BRESCIA · PHP / LARAVEL · DJANGO · N8N</text>
+
+  <!-- terminal card -->
+  <rect x="720" y="76" width="480" height="148" rx="14" fill="#0c0e1a" fill-opacity="0.92" stroke="#282451" stroke-width="1"/>
+  <circle cx="748" cy="100" r="4" fill="#3a3663"/>
+  <circle cx="762" cy="100" r="4" fill="#3a3663"/>
+  <circle cx="776" cy="100" r="4" fill="#3a3663"/>
+  <line x1="720" y1="116" x2="1200" y2="116" stroke="#1e1b3c" stroke-width="1"/>
+
+  <text x="748" y="143" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="14" fill="#8b86a8">luca@dev:~$ <tspan fill="#d6d2ea">php artisan about</tspan></text>
+  <text x="748" y="169" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="14" fill="#7b769b">PHP</text>
+  <text x="1172" y="169" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="14" fill="#a78bfa">8.2</text>
+  <text x="748" y="193" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="14" fill="#7b769b">Database</text>
+  <text x="1172" y="193" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="14" fill="#a78bfa">MariaDB</text>
+  <text x="748" y="217" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="14" fill="#7b769b">Automazioni</text>
+  <text x="1172" y="217" text-anchor="end" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="14" fill="#5fd39b">n8n</text>
+</svg>
