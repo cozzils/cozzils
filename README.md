@@ -2,7 +2,7 @@
 
 Tecnico informatico a Brescia. Sviluppo applicazioni **PHP/Laravel** e **Django**, gestisco database **MariaDB** e costruisco automazioni **n8n** per PMI. Studio, misuro, verifico.
 
-[Portfolio](https://cozzils.github.io/Porfoglio-Cozzi/) · [Email](mailto:cozziluca1@gmail.com) · [GitHub](https://github.com/cozzils)
+[Portfolio](https://cozzils.github.io/Porfoglio-Cozzi/) · [CV](https://cozzils.github.io/Porfoglio-Cozzi/CV-Luca-Cozzi.pdf) · [Email](mailto:cozziluca1@gmail.com) · [GitHub](https://github.com/cozzils)
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
