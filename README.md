@@ -23,9 +23,9 @@ Tecnico informatico a Brescia. Sviluppo applicazioni **PHP/Laravel** e **Django*
 
 ## Progetti
 
-**Valhalla** — sito vetrina realizzato e consegnato a un cliente: struttura, responsive, messa online.
+**af-elektra.** — sito vetrina realizzato e consegnato a un cliente: struttura, responsive, messa online.
 
-**Life Hub** — app Django per spese, task, note e calendario. 166 test automatici, deploy su Render con database Neon. *Repository privato.*
+**Life Hub** — app Django per spese, task, note e calendario. deploy su Render con database Neon. *Repository privato.*
 
 **Automazioni n8n** — prototipi di workflow per PMI: lead verso CRM, bozze di preventivo, gestione documenti. *Demo su richiesta.*
 
